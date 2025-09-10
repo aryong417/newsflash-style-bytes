@@ -31,7 +31,7 @@ const Header = () => {
           {/* Logo */}
           <div className="flex items-center">
             <img 
-              src="/lovable-uploads/a9bdded0-b805-4924-8f36-14498c91e5e6.png" 
+              src="/logo.png" 
               alt="Chronicle of the Dog" 
               className="h-12 w-auto"
             />
