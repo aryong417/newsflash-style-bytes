@@ -1,8 +1,12 @@
+import { useState } from "react";
 import { Search, Menu, User } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import LoginDialog from "./LoginDialog";
 
 const Header = () => {
+  const [loginDialogOpen, setLoginDialogOpen] = useState(false);
+  
   const navigation = [
     "Training", "Behavior", "Health", "Breeds", "Sports", "Lifestyle", "Opinion"
   ];
@@ -20,7 +24,11 @@ const Header = () => {
             <Button variant="ghost" size="sm">
               Subscribe
             </Button>
-            <Button variant="ghost" size="sm">
+            <Button 
+              variant="ghost" 
+              size="sm"
+              onClick={() => setLoginDialogOpen(true)}
+            >
               <User className="h-4 w-4" />
             </Button>
           </div>
@@ -65,6 +73,11 @@ const Header = () => {
           </div>
         </div>
       </div>
+      
+      <LoginDialog 
+        open={loginDialogOpen} 
+        onOpenChange={setLoginDialogOpen} 
+      />
     </header>
   );
 };
