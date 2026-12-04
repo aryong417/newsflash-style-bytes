@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
+      <aside className="bg-slate-900 text-white text-center text-sm px-4 py-3">Portfolio prototype by Ariel P. Bayson. Editorial content is illustrative sample copy; this is not an official publication. Account and subscription features are disabled.</aside>
       <Header />
       <BreakingNews />
       
@@ -66,7 +67,7 @@ const Index = () => {
                     and adapting our methods accordingly. One size does not fit all."
                   </blockquote>
                   <cite className="byline">
-                    — Dr. Patricia McConnell, Certified Applied Animal Behaviorist
+                    Sample editorial quotation for layout demonstration
                   </cite>
                 </div>
               </section>
